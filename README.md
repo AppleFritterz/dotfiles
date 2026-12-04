@@ -9,7 +9,7 @@ Arch Linux dotfiles managed with a bare git repository.
 git clone --bare https://github.com/AppleFritterz/dotfiles.git $HOME/.dotfiles
 ```
 
-**2. Add the alias temporarily**
+**2. Add the alias**
 ```bash
 alias dotfiles='git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
 ```
@@ -35,14 +35,7 @@ dotfiles config status.showUntrackedFiles no
 ```bash
 source ~/.bashrc
 ```
-The alias is in `.bashrc` — sourcing it makes it permanent without opening a new shell.
 
 ## Dependencies
 
 - `delta` - required for gitconfig diff pager (`pacman -S git-delta`)
-- `vim-plug` - required for vim plugins to load.
-  ```bash
-  curl -fLo ~/.vim/autoload/plug.vim --create-dirs \
-      https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
-  ```
-    then open vim and run `:PlugInstall`
