@@ -1,0 +1,10 @@
+#!/bin/sh
+
+# background services
+hyprlauncher --daemon &
+hyprpaper &
+mako &
+ironbar &
+
+# finally, window manager
+exec rhine
