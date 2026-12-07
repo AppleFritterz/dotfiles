@@ -1,8 +1,12 @@
+startup [
+    awww-daemon
+]
+
 keybinds [
     # basic create/kill hotkeys
     super, c, close, Focus
     super, m, exit
-    super, r, launch, hyprlauncher
+    super, r, launch, rofi -show drun
     super, q, launch, kitty
 
     # workspaces

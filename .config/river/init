@@ -1,8 +1,6 @@
 #!/bin/sh
 
 # background services
-hyprlauncher --daemon &
-hyprpaper &
 mako &
 ironbar &
 
