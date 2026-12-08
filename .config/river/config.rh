@@ -1,4 +1,5 @@
 startup [
+    # aww starts here to ensure river has had time to initialize outputs
     awww-daemon
 ]
 
@@ -8,6 +9,12 @@ keybinds [
     super, m, exit
     super, r, launch, rofi -show drun
     super, q, launch, kitty
+
+    # basic window focus selection
+    super, Left, moveFocus, Left
+    super, Right, moveFocus, Right
+    super, Up, moveFocus, Up
+    super, Down, moveFocus, Down
 
     # workspaces
     super, 1, focusWorkspace, 0
@@ -41,4 +48,11 @@ keybinds [
     none, XF86AudioPrev, launch, playerctl prev
 
     # TODO: Brightness controls
+]
+
+windowrules [
+    # PiP settings: small, bottom-right corner.
+    title, Picture-in-Picture, float, true
+    title, Picture-in-Picture, size, 0.25, 0.25
+    title, Picture-in-Picture, position, 0.74, 0.74
 ]
